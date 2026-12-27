@@ -1,1 +1,167 @@
 
+<!DOCTYPE html>
+<html lang="fa" dir="rtl">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport"
+content="width=device-width, initial-scale=1.0">
+
+<title>Facto | فکتو</title>
+
+<style>
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  font-family: Tahoma, Arial, sans-serif;
+  background: #f3efff;
+  color: #252038;
+}
+
+header {
+  background: linear-gradient(135deg, #39166b, #8549df);
+  color: white;
+  text-align: center;
+  padding: 40px 15px;
+}
+
+.logo {
+  font-size: 52px;
+  font-weight: bold;
+  letter-spacing: 3px;
+  direction: ltr;
+}
+
+header p {
+  font-size: 15px;
+  line-height: 1.8;
+}
+
+main {
+  max-width: 650px;
+  margin: 25px auto;
+  padding: 15px;
+}
+
+.card {
+  background: white;
+  border-radius: 20px;
+  padding: 22px;
+  margin-bottom: 20px;
+  box-shadow: 0 5px 20px #00000012;
+}
+
+h2 {
+  color: #6335ad;
+  font-size: 21px;
+}
+
+textarea {
+  width: 100%;
+  min-height: 160px;
+  border: 2px solid #ded5ef;
+  border-radius: 12px;
+  padding: 15px;
+  font-family: inherit;
+  font-size: 16px;
+  resize: vertical;
+}
+
+button {
+  width: 100%;
+  margin-top: 15px;
+  padding: 15px;
+  border: none;
+  border-radius: 12px;
+  background: #7040c7;
+  color: white;
+  font-family: inherit;
+  font-size: 18px;
+  cursor: pointer;
+}
+
+button:hover {
+  background: #5428a3;
+}
+
+.result {
+  background: #f8f5ff;
+  padding: 15px;
+  border-radius: 12px;
+  line-height: 2;
+}
+
+footer {
+  text-align: center;
+  padding: 20px;
+  color: #777;
+  font-size: 13px;
+}
+</style>
+</head>
+
+<body>
+
+<header>
+  <div class="logo">Facto</div>
+  <p>فکتو؛ دستیار هوشمند بررسی صحت اخبار</p>
+</header>
+
+<main>
+
+  <section class="card">
+    <h2>بررسی صحت خبر</h2>
+
+    <textarea id="news"
+    placeholder="لینک خبر یا متن خبر را اینجا وارد کنید..."></textarea>
+
+    <button onclick="checkNews()">
+      بررسی صحت خبر
+    </button>
+  </section>
+
+  <section class="card">
+    <h2>نتیجه بررسی</h2>
+
+    <div class="result" id="result">
+      نتیجه بررسی خبر در این قسمت نمایش داده می‌شود.
+    </div>
+  </section>
+
+  <section class="card">
+    <h2>درباره فکتو</h2>
+    <p>
+      فکتو با هدف کمک به تشخیص اخبار نادرست
+      و بررسی شواهد و منابع خبری طراحی شده است.
+    </p>
+  </section>
+
+</main>
+
+<footer>
+  Facto | Version 1.0
+</footer>
+
+<script>
+function checkNews() {
+  const news = document
+    .getElementById("news").value.trim();
+
+  const result = document
+    .getElementById("result");
+
+  if (!news) {
+    result.textContent =
+      "لطفاً لینک یا متن خبر را وارد کنید.";
+    return;
+  }
+
+  result.textContent =
+    "خبر دریافت شد. بخش هوش مصنوعی هنوز متصل نشده است.";
+}
+</script>
+
+</body>
+</html>
