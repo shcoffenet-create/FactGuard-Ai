@@ -2,301 +2,246 @@
 <html lang="fa" dir="rtl">
 <head>
 <meta charset="UTF-8">
-<meta name="viewport"
-content="width=device-width, initial-scale=1">
+<meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Facto | فکتو</title>
 
 <style>
 *{box-sizing:border-box}
-
 body{
- margin:0;
- background:#10111b;
- color:#f3f1fa;
- font-family:Tahoma,Arial,sans-serif;
- line-height:1.8;
+  margin:0;
+  background:#0b1020;
+  color:#fff;
+  font-family:Tahoma,Arial,sans-serif;
+  line-height:1.9;
 }
-
-main{
- max-width:620px;
- margin:auto;
- padding:20px 16px;
+.container{
+  max-width:650px;
+  margin:auto;
+  padding:22px;
 }
-
 header{
- text-align:center;
- padding:22px 0 25px;
+  text-align:center;
+  padding:25px 0;
 }
-
 .logo{
- display:flex;
- justify-content:center;
- align-items:center;
- gap:12px;
- direction:ltr;
+  font-size:42px;
+  font-weight:bold;
+  background:linear-gradient(90deg,#a855f7,#38bdf8,#2dd4bf);
+  -webkit-background-clip:text;
+  color:transparent;
 }
-
-.brand{
- font-size:48px;
- font-weight:bold;
- background:linear-gradient(90deg,#bd8aff,#55d9ff);
- -webkit-background-clip:text;
- background-clip:text;
- color:transparent;
+.subtitle{color:#aab5cc;font-size:14px}
+.panel{
+  background:#151d32;
+  padding:20px;
+  border-radius:20px;
+  border:1px solid #29334c;
 }
-
-.subtitle{
- color:#b6b5c8;
- font-size:14px;
- margin:5px 0;
-}
-
-.card{
- background:#1b1c2b;
- border:1px solid #303144;
- border-radius:22px;
- padding:20px;
- margin-bottom:16px;
-}
-
-h2{
- font-size:19px;
- margin:0 0 14px;
- color:#e4d7ff;
-}
-
 textarea{
- width:100%;
- min-height:145px;
- resize:vertical;
- border:1px solid #45465d;
- border-radius:15px;
- background:#11121e;
- color:white;
- padding:14px;
- font:inherit;
- font-size:16px;
+  width:100%;
+  min-height:160px;
+  background:#0b1020;
+  border:1px solid #394563;
+  border-radius:14px;
+  padding:14px;
+  color:white;
+  font:inherit;
+  resize:vertical;
 }
-
-textarea:focus{
- outline:2px solid #a477ff;
+button{
+  width:100%;
+  border:0;
+  border-radius:14px;
+  padding:14px;
+  margin-top:12px;
+  background:linear-gradient(90deg,#9333ea,#2563eb,#0d9488);
+  color:white;
+  font:inherit;
+  font-weight:bold;
+  cursor:pointer;
 }
-
-.btn{
- display:flex;
- align-items:center;
- justify-content:center;
- gap:10px;
- width:100%;
- border:0;
- border-radius:30px;
- padding:14px 10px;
- margin-top:12px;
- color:white;
- font:inherit;
- font-weight:bold;
- font-size:16px;
- cursor:pointer;
- text-decoration:none;
- transition:transform .15s;
+#result{
+  margin-top:20px;
+  background:#151d32;
+  border-radius:18px;
+  padding:18px;
 }
-
-.btn:active{transform:scale(.97)}
-
-.purple{
- background:linear-gradient(100deg,#7544df,#a43ed0);
+.status{
+  background:#493b18;
+  color:#fde68a;
+  border-radius:12px;
+  padding:12px;
+  text-align:center;
+  font-weight:bold;
 }
-
-.blue{
- background:linear-gradient(100deg,#0877c9,#00a9c5);
+a{
+  display:block;
+  color:#7dd3fc;
+  padding:10px;
+  margin-top:8px;
+  background:#202b43;
+  border-radius:10px;
+  text-decoration:none;
 }
-
-.teal{
- background:linear-gradient(100deg,#087f8c,#19a889);
+.tag{
+  display:inline-block;
+  background:#29334c;
+  border-radius:20px;
+  padding:4px 12px;
+  margin:3px;
+  font-size:13px;
 }
-
-.icon{
- width:24px;
- height:24px;
- flex-shrink:0;
-}
-
-.result{
- background:#131421;
- border:1px solid #303144;
- border-radius:14px;
- padding:14px;
- color:#c8c6da;
- overflow-wrap:anywhere;
-}
-
-.result a{
- display:block;
- color:#79d7ff;
- padding:9px 0;
- text-decoration:none;
- border-bottom:1px solid #303144;
-}
-
-.note{
- color:#a5a4ba;
- font-size:13px;
- margin:10px 0 0;
-}
-
 footer{
- text-align:center;
- color:#85849b;
- font-size:12px;
- padding:12px;
+  text-align:center;
+  color:#8793ac;
+  font-size:12px;
+  margin-top:25px;
 }
 </style>
 </head>
 
 <body>
-<main>
+<div class="container">
 
 <header>
-<div class="logo">
-<svg width="48" height="55" viewBox="0 0 48 55">
-<defs>
-<linearGradient id="shield" x2="1" y2="1">
-<stop stop-color="#b77aff"/>
-<stop offset="1" stop-color="#16c9ed"/>
-</linearGradient>
-</defs>
-<path d="M24 2 L45 10 V27 Q44 43 24 53 Q4 43 3 27 V10 Z"
-fill="url(#shield)"/>
-<path d="M13 26 L21 34 L36 18"
-fill="none" stroke="white" stroke-width="5"
-stroke-linecap="round" stroke-linejoin="round"/>
-</svg>
-<span class="brand">Facto</span>
-</div>
-<p class="subtitle">دستیار هوشمند راستی‌آزمایی اخبار</p>
+  <div class="logo">🛡 Facto</div>
+  <div class="subtitle">دستیار بررسی صحت اخبار</div>
 </header>
 
-<section class="card">
-<h2>بررسی خبر</h2>
+<div class="panel">
+  <h3>بررسی خبر</h3>
 
-<textarea id="news"
-placeholder="متن خبر، ادعا یا لینک خبر را وارد کنید..."></textarea>
+  <textarea id="news"
+  placeholder="متن خبر یا لینک خبر را وارد کنید..."></textarea>
 
-<button class="btn purple" onclick="searchWiki()">
-<svg class="icon" viewBox="0 0 24 24"
-fill="none" stroke="currentColor" stroke-width="2">
-<circle cx="10" cy="10" r="7"/>
-<path d="M15 15 L22 22"/>
-</svg>
-جست‌وجوی منابع
-</button>
-
-<a id="google" class="btn blue"
-target="_blank" rel="noopener noreferrer"
-style="display:none">
-جست‌وجو در گوگل
-</a>
-
-<p id="message" class="note" role="status"></p>
-</section>
-
-<section class="card">
-<h2>منابع ویکی‌پدیا</h2>
-<div id="result" class="result" aria-live="polite">
-هنوز جست‌وجویی انجام نشده است.
+  <button onclick="analyze()">🔍 بررسی خبر</button>
 </div>
-</section>
 
-<section class="card">
-<h2>نتیجه راستی‌آزمایی</h2>
-<div class="result">
-<svg class="icon" viewBox="0 0 24 24"
-fill="none" stroke="#b48aff" stroke-width="2">
-<path d="M12 2 L21 6 V13 Q20 19 12 22 Q4 19 3 13 V6 Z"/>
-<path d="M8 12 L11 15 L16 9"/>
-</svg>
-در انتظار فعال‌سازی موتور تحلیل هوشمند
+<div id="result" hidden>
+  <h3>نتیجه بررسی</h3>
+
+  <div class="status">
+    🟡 نیاز به بررسی بیشتر
+  </div>
+
+  <p id="reason"></p>
+
+  <h4>کلمات کلیدی</h4>
+  <div id="keywords"></div>
+
+  <h4>جست‌وجوی منابع</h4>
+  <div id="sources"></div>
+
+  <p class="subtitle">
+    لینک‌های زیر برای جست‌وجوی شواهد هستند،
+    نه تأیید صحت خبر.
+  </p>
 </div>
-<p class="note">
-جست‌وجوی منابع به‌تنهایی به معنی تأیید یا رد خبر نیست.
-</p>
-</section>
 
-<footer>Facto • Version 2.0</footer>
-</main>
+<footer>Facto AI — News Verification</footer>
+
+</div>
 
 <script>
-const news=document.getElementById("news");
-const result=document.getElementById("result");
-const google=document.getElementById("google");
-const message=document.getElementById("message");
+const stopWords = new Set([
+  "از","به","در","با","که","این","آن","را",
+  "برای","است","شد","و","یا","یک","تا","بر",
+  "های","می","شود","کرد","خبر","اخبار"
+]);
 
-let requestId=0;
+function extractKeywords(text){
+  const words = text
+    .replace(/[^\u0600-\u06FFa-zA-Z0-9\s]/g," ")
+    .split(/\s+/)
+    .filter(w => w.length > 2 && !stopWords.has(w));
 
-news.addEventListener("input",()=>{
- requestId++;
- google.style.display="none";
- result.textContent="برای متن جدید جست‌وجو کنید.";
- message.textContent="";
-});
+  const counts = {};
 
-async function searchWiki(){
- const q=news.value.trim();
- const current=++requestId;
-
- if(!q){
-  message.textContent="لطفاً متن خبر را وارد کنید.";
-  return;
- }
-
- google.href="https://www.google.com/search?q="
- +encodeURIComponent(q);
- google.style.display="flex";
-
- message.textContent="در حال جست‌وجوی منابع...";
- result.textContent="لطفاً صبر کنید...";
-
- try{
-  const params=new URLSearchParams({
-   action:"query",
-   list:"search",
-   srsearch:q,
-   srlimit:"5",
-   format:"json",
-   origin:"*"
+  words.forEach(w=>{
+    counts[w] = (counts[w] || 0) + 1;
   });
 
-  const response=await fetch(
-   "https://fa.wikipedia.org/w/api.php?"+params
-  );
+  return Object.keys(counts)
+    .sort((a,b)=>counts[b]-counts[a])
+    .slice(0,8);
+}
 
-  if(!response.ok) throw new Error();
+function addSource(name,url){
+  const a = document.createElement("a");
+  a.textContent = name;
+  a.href = url;
+  a.target = "_blank";
+  a.rel = "noopener noreferrer";
+  document.getElementById("sources").appendChild(a);
+}
 
-  const data=await response.json();
-  if(current!==requestId) return;
+function analyze(){
+  const input = document.getElementById("news");
+  const news = input.value.trim();
 
-  const items=data.query?.search || [];
-  result.textContent="";
-
-  if(!items.length){
-   result.textContent="منبع مرتبطی پیدا نشد.";
+  if(!news){
+    alert("لطفاً متن یا لینک خبر را وارد کنید.");
+    return;
   }
 
-  items.forEach(item=>{
-   const a=document.createElement("a");
-   a.href="https://fa.wikipedia.org/?curid="+item.pageid;
-   a.target="_blank";
-   a.rel="noopener noreferrer";
-   a.textContent=item.title;
-   result.appendChild(a);
+  const result = document.getElementById("result");
+  const keywords = document.getElementById("keywords");
+  const sources = document.getElementById("sources");
+
+  keywords.innerHTML = "";
+  sources.innerHTML = "";
+
+  const isURL = /^https?:\/\/\S+$/i.test(news);
+  let query = news;
+
+  if(isURL){
+    try{
+      const url = new URL(news);
+      query = url.hostname + " " +
+        decodeURIComponent(url.pathname)
+        .replace(/[-_/]/g," ");
+    }catch(e){
+      query = news;
+    }
+  }
+
+  const words = extractKeywords(query);
+
+  words.forEach(word=>{
+    const tag = document.createElement("span");
+    tag.className = "tag";
+    tag.textContent = word;
+    keywords.appendChild(tag);
   });
 
-  message.textContent="جست‌وجو پایان یافت.";
- }catch(e){
-  if(current!==requestId) return;
-  result.textContent="خطا در اتصال به ویکی‌پدیا.";
-  message.textContent="اتصال اینترنت را بررسی کنید.";
- }
+  const search = words.length
+    ? words.join(" ")
+    : query;
+
+  const q = encodeURIComponent(search);
+
+  document.getElementById("reason").textContent =
+    isURL
+    ? "لینک دریافت شد. برای بررسی دقیق، متن خبر را نیز وارد کنید."
+    : "کلمات کلیدی استخراج شدند. برای صدور حکم قطعی، شواهد معتبر باید بررسی شوند.";
+
+  addSource(
+    "🔎 جست‌وجوی خبر در گوگل",
+    "https://www.google.com/search?q="+q
+  );
+
+  addSource(
+    "📰 جست‌وجو در اخبار گوگل",
+    "https://news.google.com/search?q="+q
+  );
+
+  addSource(
+    "📚 جست‌وجو در ویکی‌پدیا",
+    "https://fa.wikipedia.org/w/index.php?search="+q
+  );
+
+  result.hidden = false;
+  result.scrollIntoView({behavior:"smooth"});
 }
 </script>
 </body>
