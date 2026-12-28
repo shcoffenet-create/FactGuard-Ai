@@ -1,103 +1,91 @@
-
 <!DOCTYPE html>
 <html lang="fa" dir="rtl">
 <head>
 <meta charset="UTF-8">
 <meta name="viewport"
-content="width=device-width, initial-scale=1.0">
+content="width=device-width, initial-scale=1">
 
 <title>Facto | فکتو</title>
 
 <style>
-* {
-  box-sizing: border-box;
+*{box-sizing:border-box}
+
+body{
+ margin:0;
+ font-family:Tahoma,Arial,sans-serif;
+ background:#f3efff;
+ color:#292238;
 }
 
-body {
-  margin: 0;
-  font-family: Tahoma, Arial, sans-serif;
-  background: #f3efff;
-  color: #252038;
+header{
+ background:linear-gradient(135deg,#39166b,#8549df);
+ color:white;
+ text-align:center;
+ padding:35px 15px;
 }
 
-header {
-  background: linear-gradient(135deg, #39166b, #8549df);
-  color: white;
-  text-align: center;
-  padding: 40px 15px;
+.logo{
+ font-size:52px;
+ font-weight:bold;
+ direction:ltr;
 }
 
-.logo {
-  font-size: 52px;
-  font-weight: bold;
-  letter-spacing: 3px;
-  direction: ltr;
+main{
+ max-width:650px;
+ margin:auto;
+ padding:15px;
 }
 
-header p {
-  font-size: 15px;
-  line-height: 1.8;
+.card{
+ background:white;
+ border-radius:20px;
+ padding:22px;
+ margin:18px 0;
+ box-shadow:0 4px 15px #00000012;
 }
 
-main {
-  max-width: 650px;
-  margin: 25px auto;
-  padding: 15px;
+h2{color:#6335ad;font-size:21px}
+
+textarea{
+ width:100%;
+ min-height:130px;
+ padding:12px;
+ border:2px solid #ded5ef;
+ border-radius:12px;
+ font-family:inherit;
+ font-size:16px;
 }
 
-.card {
-  background: white;
-  border-radius: 20px;
-  padding: 22px;
-  margin-bottom: 20px;
-  box-shadow: 0 5px 20px #00000012;
+button,.btn{
+ display:block;
+ width:100%;
+ padding:15px;
+ margin-top:12px;
+ background:#7040c7;
+ color:white;
+ border:0;
+ border-radius:12px;
+ font-family:inherit;
+ font-size:16px;
+ cursor:pointer;
+ text-align:center;
+ text-decoration:none;
 }
 
-h2 {
-  color: #6335ad;
-  font-size: 21px;
+.result{
+ background:#f8f5ff;
+ border-radius:12px;
+ padding:15px;
+ line-height:1.9;
+ overflow-wrap:anywhere;
 }
 
-textarea {
-  width: 100%;
-  min-height: 160px;
-  border: 2px solid #ded5ef;
-  border-radius: 12px;
-  padding: 15px;
-  font-family: inherit;
-  font-size: 16px;
-  resize: vertical;
-}
+a{color:#6335ad}
 
-button {
-  width: 100%;
-  margin-top: 15px;
-  padding: 15px;
-  border: none;
-  border-radius: 12px;
-  background: #7040c7;
-  color: white;
-  font-family: inherit;
-  font-size: 18px;
-  cursor: pointer;
-}
-
-button:hover {
-  background: #5428a3;
-}
-
-.result {
-  background: #f8f5ff;
-  padding: 15px;
-  border-radius: 12px;
-  line-height: 2;
-}
-
-footer {
-  text-align: center;
-  padding: 20px;
-  color: #777;
-  font-size: 13px;
+footer{
+ text-align:center;
+ color:#777;
+ padding:20px;
 }
 </style>
 </head>
@@ -105,61 +93,113 @@ footer {
 <body>
 
 <header>
-  <div class="logo">Facto</div>
-  <p>فکتو؛ دستیار هوشمند بررسی صحت اخبار</p>
+<div class="logo">Facto</div>
+<p>فکتو؛ دستیار هوشمند بررسی صحت اخبار</p>
 </header>
 
 <main>
 
-  <section class="card">
-    <h2>بررسی صحت خبر</h2>
+<section class="card">
+<h2>بررسی خبر</h2>
 
-    <textarea id="news"
-    placeholder="لینک خبر یا متن خبر را اینجا وارد کنید..."></textarea>
+<textarea id="news"
+placeholder="متن خبر یا عبارت مورد نظر را وارد کنید..."></textarea>
 
-    <button onclick="checkNews()">
-      بررسی صحت خبر
-    </button>
-  </section>
+<button onclick="searchWiki()">
+جست‌وجوی منابع
+</button>
 
-  <section class="card">
-    <h2>نتیجه بررسی</h2>
+<a id="google" class="btn"
+target="_blank" rel="noopener noreferrer"
+style="display:none">
+جست‌وجو در گوگل
+</a>
 
-    <div class="result" id="result">
-      نتیجه بررسی خبر در این قسمت نمایش داده می‌شود.
-    </div>
-  </section>
+</section>
 
-  <section class="card">
-    <h2>درباره فکتو</h2>
-    <p>
-      فکتو با هدف کمک به تشخیص اخبار نادرست
-      و بررسی شواهد و منابع خبری طراحی شده است.
-    </p>
-  </section>
+<section class="card">
+<h2>منابع ویکی‌پدیا</h2>
+
+<div id="result" class="result">
+نتایج جست‌وجو اینجا نمایش داده می‌شود.
+</div>
+
+</section>
+
+<section class="card">
+<h2>تحلیل هوش مصنوعی</h2>
+<div class="result">
+این بخش در مرحله بعد فعال می‌شود.
+</div>
+</section>
 
 </main>
 
-<footer>
-  Facto | Version 1.0
-</footer>
+<footer>Facto | Version 1.1</footer>
 
 <script>
-function checkNews() {
-  const news = document
-    .getElementById("news").value.trim();
+async function searchWiki(){
 
-  const result = document
-    .getElementById("result");
+ const q=document.getElementById("news")
+ .value.trim();
 
-  if (!news) {
-    result.textContent =
-      "لطفاً لینک یا متن خبر را وارد کنید.";
-    return;
+ const result=document.getElementById("result");
+ const google=document.getElementById("google");
+
+ if(!q){
+  result.textContent="لطفاً متن را وارد کنید.";
+  return;
+ }
+
+ google.href="https://www.google.com/search?q="
+ +encodeURIComponent(q);
+
+ google.style.display="block";
+
+ result.textContent="در حال جست‌وجو...";
+
+ try{
+  const params=new URLSearchParams({
+   action:"query",
+   list:"search",
+   srsearch:q,
+   srlimit:"5",
+   format:"json",
+   origin:"*"
+  });
+
+  const response=await fetch(
+   "https://fa.wikipedia.org/w/api.php?"+params
+  );
+
+  if(!response.ok) throw new Error();
+
+  const data=await response.json();
+  const items=data.query.search;
+
+  result.textContent="";
+
+  if(!items.length){
+   result.textContent="نتیجه‌ای پیدا نشد.";
+   return;
   }
 
-  result.textContent =
-    "خبر دریافت شد. بخش هوش مصنوعی هنوز متصل نشده است.";
+  items.forEach(item=>{
+   const link=document.createElement("a");
+   link.href="https://fa.wikipedia.org/?curid="
+   +item.pageid;
+   link.target="_blank";
+   link.rel="noopener noreferrer";
+   link.textContent=item.title;
+
+   result.appendChild(link);
+   result.appendChild(document.createElement("br"));
+  });
+
+ }catch(e){
+  result.textContent=
+  "جست‌وجوی ویکی‌پدیا انجام نشد. دوباره امتحان کنید.";
+ }
 }
 </script>
 
